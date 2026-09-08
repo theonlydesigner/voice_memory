@@ -11,3 +11,14 @@ Today, first of all, I assigned all the components to their GPIO pins in my micr
 ![notes](images/consumption_Sept5.jpeg)
 ![notes](images/finalList_Sept5.jpeg)
 **total time spent: 2.0 hours**
+
+## Entry 3: September 8
+To be honest with you guys I had been doing my research with AI. Not all but a bit. And it led me down a wrong path, today I sat with clarity and I saw what the hell is this complex shit I have been doing which makes no sense. This was supposed to be cheap and easily built by anyone who does not even have a freaking idea about hardware. So i said scratch all that, i'm doing this all again. So there I was back to square 1. I did my reasearch again this time without absolutely any AI(not too Gemini on that AI search). I took inspirations from many place and the one I liked the most was Pocket. I clearly defined my new components which are- an ESP32S3, a switch, battery and a mic. No other bs. I created the schematics(finding the right footprints was very hard). I did not find the symbol for the mic so i used 1x2 connector for that and 1x6 for a battery. Then I made the PCB(which I changed two times because i made the wrong size of rectangle in edge.cuts) and arranged the parts in their places. I had already used up my 4.5 hrs so I decided that I'll do the wirings/routings and silkscreen tomorrow.(Or god knows when)
+![images](images/componentsOnCAD.png)
+![images](images/closeUpComponent.png)
+![images](images/firstWiringTry.png)
+![images](images/finalWiring.png)
+![images](images/footprintAssignment.png)
+![images](images/firstPCB.png)
+![images](images/finalPCB.png)
+**total time spent: 4.5 hours**
