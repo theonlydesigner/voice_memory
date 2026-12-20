@@ -22,3 +22,7 @@ To be honest with you guys I had been doing my research with AI. Not all but a b
 ![images](images/firstPCB.png)
 ![images](images/finalPCB.png)
 **total time spent: 4.5 hours**
+
+## Entry 4: 20 December
+So I'm back to this project after a really long time. Now the essentials were in but i missed out a major point. i wanted the design of the project in a way such that the intuitive placement would be camera facing the front. having a pcb was clearly against it because the camera would face up. so i put on my tinkering hat and i realised if i attached all the connections using wires without a pcb i'll have much more freedom over placement. so i kept that as an option too. it was already night i went on to sleep and took my toothbrush and an idea hit me(seems like a movie story but trust me). i explained my idea to gemini so it can give me an image so that i can give my idea a visual form. the image is uploaded. i think the image has accomplished what i wanted but the mcu is pretty deformed and all so i'll have to actually build it in onshape which i'll do now. also im switching the mcu to esp32-s3-sense because i'll get a mic and camera both in it without a seperate module.
+![image](images/pebbleDesign.png)
