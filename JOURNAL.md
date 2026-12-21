@@ -27,3 +27,12 @@ To be honest with you guys I had been doing my research with AI. Not all but a b
 So I'm back to this project after a really long time. Now the essentials were in but i missed out a major point. i wanted the design of the project in a way such that the intuitive placement would be camera facing the front. having a pcb was clearly against it because the camera would face up. so i put on my tinkering hat and i realised if i attached all the connections using wires without a pcb i'll have much more freedom over placement. so i kept that as an option too. it was already night i went on to sleep and took my toothbrush and an idea hit me(seems like a movie story but trust me). i explained my idea to gemini so it can give me an image so that i can give my idea a visual form. the image is uploaded. i think the image has accomplished what i wanted but the mcu is pretty deformed and all so i'll have to actually build it in onshape which i'll do now. also im switching the mcu to esp32-s3-sense because i'll get a mic and camera both in it without a seperate module.
 ![image](images/pebbleDesign.png)
 **total time spent: 2.0 hours**
+
+## Entry 5: 21 December
+Beholdd the great lockk in. btw i went to watch doomsday today and it was soo peak. so back to the topic, i did so much on the enclosure today. i woke up around 7(idk how so early) and worked till 11:30(i had my movie at 12). firstly i had focused on arranging all the pieces in the correct place on top of a sketch of a random sized rectangle. i shrinked the rectangle to its maximum potential to get the smallest possible size. after that i created the wall on four sized in which i had to take deep care of tolerances, so i kept an extra distance of 0.2mm between every touching part. i also cut out holes for camera and mic. the mic of hard to figure out because the 3d model did not have a mic module by default so i had to guess it. i created a cap and lip for tact switch. then i created a bottom cover where i also used the snap fit thingy to connect the bottom case and upper. i also removed from the bottom cover to create a fingernail space to pull the cover apart to open the box. all images of the cad are linked.
+![images](images/bottomWithLid.png)
+![images](images/right.png)
+![images](images/side.png)
+![images](images/angled.png)
+![images](images/bottomWithoutLid.png)
+**total time spent: 4.5 hours**
